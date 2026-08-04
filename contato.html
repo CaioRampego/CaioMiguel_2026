@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+
+    <link rel="icon" type="image/jpg" href="img/sonhocapa.jpg">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html">Sonho</a> |
+        <a href="hoje.html">Hoje</a> |
+        <a href="futuro.html">Futuro</a> |
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <h1>Contato</h1>
+
+    <form onsubmit="return validar()">
+
+        <label for="nome">Nome: </label><br>
+        <input type="text" id="nome" name="nome"  placeholder="Digite seu nome"><br><br>
+
+        <label for="nota">Nota:</label><br>
+
+        <select id="nota" name="nota">
+            <option value="">Selecione uma nota</option>
+            <option value="0">0</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+        </select>
+
+        <br><br>
+
+        <label for="comentario">Deixe aqui o que achou do site / Sugestões:</label><br>
+
+        <textarea id="comentario" rows="6" cols="40" disabled></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Enviar">
+
+    </form>
+
+    <footer>
+        <p><center>Caio Miguel da Silva Rampego 2026 © Todos os direitos reservados</center></p>
+        <p><center>Trabalho acadêmico sem fins lucrativos</center></p>
+    </footer>
+
+    <script>
+
+        function validar() {
+
+            let nome = document.getElementById("nome").value;
+            let nota = document.getElementById("nota").value;
+
+            if (nome.trim() == "") {
+                alert("Digite seu nome.");
+                return false;
+            }
+
+            if (nota == "") {
+                alert("Escolha uma nota.");
+                return false;
+            }
+
+            alert("Obrigado pela sua avaliação!");
+            return true;
+        }
+
+    </script>
+
+</body>
+
+</html>
